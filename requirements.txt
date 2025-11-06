@@ -1,0 +1,9 @@
+faster-whisper>=1.0.0
+yt-dlp>=2024.4.9
+deep-translator>=1.11.4
+openai>=1.40.0
+numpy>=1.26.0
+regex>=2023.12.25
+tqdm>=4.66.0
+
+

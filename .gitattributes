@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# Treat common text files as text
+*.md text
+*.py text
+*.txt text
+*.srt text linguist-detectable=true
+
+# Keep line endings consistent
+.gitattributes text
+.gitignore text
+
